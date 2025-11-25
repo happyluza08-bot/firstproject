@@ -1,0 +1,66 @@
+/* input{
+    width: 390px;
+    height: 70px;
+    font-size: 2em;
+    border: 3px solid green;
+    border-radius: 90px;
+    padding-left: 30px;
+    outline-color: red;
+}
+label{
+    font-weight: 700;
+    font-size: 2em;
+} */
+.form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+ }
+ form{
+    background-color: brown;
+    width: 35%;
+    height: 250px;
+    padding: 20px;
+    border-radius: 10px;
+ }
+ .names{
+    display: flex;
+    justify-content: space-between;
+ }
+label{
+    font-size: 1.4em;
+    font-weight: 200;
+    color: white;
+ }
+ .names input{
+    width: 180px;
+    height: 25px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 0.9em;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    padding-left: 5px;
+    background-color: rgb(205,204,204);
+ }
+ #email{
+    width: 430px;
+    height: 25px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 0.9em;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    padding-left: 5px;
+    background-color: rgb(205,204,204);
+ }
+ #file::file-selector-button{
+    background-color: yellow;
+    width: 90px;
+    border: none;
+    border-radius: 30px;
+
+ }
